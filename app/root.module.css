@@ -1,3 +1,8 @@
+/*
+ * SPDX-FileCopyrightText: © 2026-Present IKI Systems
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ */
+
 /* Was the `body` rule in the static index.html, which held main + footer
    directly. Here one more element sits between them — <app-root> — so the
    column lives on that instead, and `body` keeps only the flex declarations

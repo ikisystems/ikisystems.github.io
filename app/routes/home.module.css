@@ -1,3 +1,8 @@
+/*
+ * SPDX-FileCopyrightText: © 2026-Present IKI Systems
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ */
+
 /* The centred 640px box the static index.html put on `main`. It lives on the
    home page's own host element instead, because the two legal pages share that
    `main` and are neither centred nor 640px wide. `flex: 1` fills the height

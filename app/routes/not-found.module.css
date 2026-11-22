@@ -1,3 +1,8 @@
+/*
+ * SPDX-FileCopyrightText: © 2026-Present IKI Systems
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ */
+
 /* The static 404.html put all of this on `body`, which held the page's four
    elements directly and nothing else — no main, no footer. Here they sit on
    the page's own host element, and the footer is suppressed for this route
