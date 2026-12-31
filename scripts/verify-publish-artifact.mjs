@@ -194,6 +194,18 @@ if (!existsSync(join(siteDir, '.nojekyll'))) {
   errors.push('missing .nojekyll (Jekyll would strip underscored paths)');
 }
 
+// The footer year is filled at build time, so a wrong one here means the
+// template or the build broke. The head carries an SPDX "© 2026-Present"
+// comment, so the pattern is anchored on <footer.
+const FOOTER_YEAR = /<footer[\s\S]*?(?:©|&copy;)\s*(\d{4})/;
+if (existsSync(join(siteDir, 'index.html'))) {
+  const shown = readFileSync(join(siteDir, 'index.html'), 'utf8').match(FOOTER_YEAR)?.[1];
+  const expected = String(new Date().getFullYear());
+  if (shown !== expected) {
+    errors.push(`footer copyright year in index.html is ${shown ?? 'missing'}, expected ${expected}`);
+  }
+}
+
 if (errors.length) {
   for (const err of errors) console.error(`verify-publish-artifact: ${err}`);
   process.exit(1);

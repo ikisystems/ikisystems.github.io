@@ -13,24 +13,43 @@
   "home": {
     "wordmark": "IKI Systems",
     "tagline": "Purpose-built software for Apple platforms.",
+    "intro": {
+      "heading": "The power is in your hands.",
+      "paragraphs": [
+        "Our software is designed so you don't have to do the work. You choose what it does, and it tells you plainly what is happening as it goes. We build for privacy and give you the choice for how to handle your data.",
+        "We bring the same principle to AI. Whether to use it, and where it runs, is up to you. In SpeakWith for Mac, it is efficient enough to run on your own computer, with no third party involved."
+      ]
+    },
     "products": [
       {
         "title": "SpeakWith",
         "icon": "speakwith-icon.png",
         "href": "https://speakwith.ikisystems.com",
-        "body": "Your spoken ideas, captured as a daily document. For Mac and iOS."
+        "body": "Your voice-to-text journal: related topics surface as you speak, and you can chat with what you've said, in one project or across several. For Mac, where the AI can run on your own device, with a companion for iPhone and iPad."
       },
       {
         "title": "HeartBond",
         "icon": "heartbond-icon.png",
         "href": "https://heartbond.ikisystems.com/",
-        "body": "Heart rate from Apple Health, drawn as a daily graph. For iPhone, iPad, and Mac."
+        "body": "A picture of each day from Apple Health: heart rate, HRV, and sleep drawn as graphs, with workouts, VO₂ max estimates, and weight alongside when you want them. For iPhone, iPad, and Mac."
       },
       {
         "title": "BreatheWith",
         "icon": "breathewith-icon.png",
         "href": "https://d108.github.io/breathewith-app-support/",
         "body": "Paced breathing for calm, focus, and sleep, guided by a visual ladder and haptic ticks. For iPhone, Apple Watch, Mac, and Android."
+      },
+      {
+        "title": "VoiceTempo",
+        "icon": "voicetempo-icon.png",
+        "status": "Coming soon",
+        "body": "Set the beat by speaking, keep time with visual, spoken, and click cues, practice with MIDI, and journal the session by voice. For iPhone and iPad."
+      },
+      {
+        "title": "DevWith",
+        "icon": "devwith-icon.png",
+        "status": "Coming soon",
+        "body": "Rewrite a commit, move HEAD, fold commits, and draft the message with a local agent, including SHA-256 repositories. For Mac."
       }
     ]
   },

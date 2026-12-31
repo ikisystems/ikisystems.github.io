@@ -16,14 +16,25 @@ that way.
 
 ## The company voice
 
-Plain, specific, and about the product rather than about us. The tagline and
-the three card bodies are the whole of it, and they follow one shape:
+Plain, specific, and about the product rather than about us. It is the
+tagline, the intro under it, and the card bodies.
+
+The intro is the one place the company speaks as "we": a heading and two short
+paragraphs saying what every product is built to do for the person using it.
+It states a principle, not a feature list, and it stays that short. Anything
+longer is a page of its own.
+
+The tagline and the card bodies follow one shape:
 
 > **what it does for you**, then **where it runs**.
 
-- "Your spoken ideas, captured as a daily document. For Mac and iOS."
-- "Heart rate from Apple Health, drawn as a daily graph. For iPhone, iPad, and
-  Mac."
+- "Your voice-to-text journal: related topics surface as you speak, and you
+  can chat with what you've said, in one project or across several. For Mac,
+  where the AI can run on your own device, with a companion for iPhone and
+  iPad."
+- "A picture of each day from Apple Health: heart rate, HRV, and sleep drawn
+  as graphs, with workouts, VO₂ max estimates, and weight alongside when you
+  want them. For iPhone, iPad, and Mac."
 
 No superlatives, no "powerful", no "seamlessly", no exclamation marks. Name the
 platforms exactly as Apple does — "Mac", "iPhone", "iPad", "iOS" — and say them
@@ -42,6 +53,12 @@ Keep all three in step: `home.tagline`, `seo.home.description` and the new
 card's `body`. A tagline that needs an exception for one card is not doing its
 job, and the fix belongs in the tagline rather than in a footnote on the card.
 Both are one-line edits in `copy.json`.
+
+The intro (`home.intro`) sits above every card too, and inherits the rule: a
+sentence there with no product named is a claim about all of them. A claim
+that is true of one product names that product, as "In SpeakWith for Mac"
+does. Say what a product can do, not what it always does, when the behaviour
+depends on a choice the person makes.
 
 ## The legal pages are not copy
 

@@ -26,8 +26,9 @@ import { useLocaleApi } from '../lib/locale';
  *
  * `copyrightHtml` is a template in copy.json carrying an entity, so it is set
  * as HTML rather than text. `{{year}}` is filled at prerender time, which is
- * build time: the published page carries a literal year, exactly as the static
- * page did, and it goes stale the same way until the next build.
+ * build time, and no script runs here to correct it afterwards. What advances
+ * the published year is the monthly `schedule` in `.github/workflows/pages.yml`,
+ * which rebuilds the site.
  *
  * Still rendered on the home page alone (see app/root.tsx). The legal pages
  * carry their own nav.

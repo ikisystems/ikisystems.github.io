@@ -22,6 +22,11 @@ on:
     branches:
       - main
   workflow_dispatch:
+  schedule:
+    # The footer year is filled at build time and this site runs no JavaScript,
+    # so a rebuild is the only thing that advances it. Monthly, so a run that
+    # GitHub drops in January is retried in February.
+    - cron: '17 10 1 * *'
 
 permissions:
   contents: write
